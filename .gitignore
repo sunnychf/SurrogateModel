@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Checkpoints (large)
+checkpoints/*.pt
+checkpoints/*.log
+
+# Results
+results/
+
+# ADELA original (not needed for training)
+ADELA/
+
+# Raw training data (already baked into precomputed)
+adela_training_data/
+training_tuples/
+
+# Other experiments (keep meta_features.npz needed for training)
+PairwiseRanking/*
+!PairwiseRanking/data/
+PairwiseRanking/data/*
+!PairwiseRanking/data/meta_features.npz
+
+# Conda envs
+venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+
+# Pipeline state
+.pipeline/
+
+# OS
+.DS_Store
+Thumbs.db
